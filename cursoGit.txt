@@ -1,11 +1,20 @@
 Objetivo General 
- Contar con el código fuente del Sistema Fiduciario YATLA que opera en BANOBRAS y los servicios de Soporte Técnico durante la transferencia del mismo, que permitan la operación fiduciaria de BANOBRAS. 
+ Contar con el código fuente del Sistema Fiduciario YATLA que opera en BANOBRAS y los servicios de Soporte Técnico durante la transferencia del mismo, 
+ que permitan la operación fiduciaria de BANOBRAS. 
  Definir el Objetivo General que tendrá el requerimiento o servicio a contratar 
-
 Objetivos Específicos 
- El sistema Fiduciario con el cual se opera hoy en día requiere de adecuaciones especificas señaladas por las instancias globalizadoras, adicionalmente a que se requiere asegurar la operación diaria a través de los Servicios de Soporte Técnico y Mantenimiento al Sistema Fiduciario y sus actualizaciones que hoy en día se encuentra operando en BANOBRAS. Con la finalidad de eliminar dependencia del proveedor se requiere de la Adquisición del Código Fuente del Sistema Fiduciario YATLA que opera en BANOBRAS. 
+ El sistema Fiduciario con el cual se opera hoy en día requiere de adecuaciones especificas señaladas por las instancias globalizadoras, 
+ adicionalmente a que se requiere asegurar la operación diaria a través de los Servicios de Soporte Técnico y Mantenimiento al Sistema Fiduciario 
+ y sus actualizaciones que hoy en día se encuentra operando en BANOBRAS. Con la finalidad de eliminar 
+ dependencia del proveedor se requiere de la Adquisición del Código Fuente del Sistema Fiduciario YATLA que opera en BANOBRAS. 
  Definir los Objetivos específicos que tendrá el requerimiento o servicio a contratar 
-
 Situación actual 
- BANOBRAS cuenta con el contrato DAGA/109/2025 para los “Servicios de soporte técnico y mantenimiento al Sistema Fiduciario que opera en Banobras”, el cual esta por fenecer el próximo 31 de marzo de 2026. El Código Fuente es propiedad de la empresa DSGCORP, lo cual  no permite que la institución haga modificaciones sin contar con un contrato de Soporte y Mantenimiento, es por esto que se plantea la Adquisición del Código Fuente del Sistema Fiduciario YATLA que opera en BANOBRAS con la finalidad de elimitar dependencias. 
- Describir el contexto actual y antecedentes involucrados en el requerimiento o servicio a contratar 
+ BANOBRAS cuenta con el contrato DAGA/109/2025 para los “Servicios de soporte técnico y mantenimiento al Sistema Fiduciario que opera en Banobras”, 
+ el cual esta por fenecer el próximo 31 de marzo de 2026. El Código Fuente es propiedad de la empresa DSGCORP, 
+ lo cual  no permite que la institución haga modificaciones sin contar con un contrato de Soporte y Mantenimiento, 
+ es por esto que se plantea la Adquisición del Código Fuente del Sistema Fiduciario YATLA que opera en BANOBRAS con la finalidad de elimitar dependencias. 
+ Describir el contexto actual y antecedentes involucrados en el requerimiento o servicio a contratar.
+
+ Lo veo Bien
+ 2525
+ 
